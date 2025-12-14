@@ -1,0 +1,156 @@
+ 
+/* Employee specific styles */
+.employee-card {
+    background-color: white;
+    padding: 1.5rem; /* Slightly reduced for better compactness */
+    border-radius: 8px;
+    margin-bottom: 1rem;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+ 
+.employee-skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-top: 0.5rem;
+}
+ 
+.skill-tag {
+    background-color: #3498db;
+    color: white;
+    padding: 0.3rem 0.8rem;
+    border-radius: 15px;
+    font-size: 0.85rem;
+}
+ 
+.employee-status-active {
+    color: #27ae60;
+    font-weight: bold;
+}
+ 
+.employee-status-inactive {
+    color: #e74c3c;
+    font-weight: bold;
+}
+ 
+/* --- Modal Form Adjustments --- */
+.modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 999;
+}
+ 
+.modal-content {
+    background: #fff;
+    margin: 5% auto;
+    padding: 1rem;
+    border-radius: 8px;
+    max-width: 500px; /* Reduce width */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    overflow-y: auto;
+    max-height: 90vh; /* Ensure scroll if content is large */
+}
+ 
+/* Reduce spacing between form fields */
+.form-group {
+    margin-bottom: 0.8rem;
+}
+ 
+/* Form actions (buttons) */
+.form-actions {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 1rem;
+}
+ 
+/* Primary Button Styling */
+.btn-primary {
+    background-color: #3498db;
+    color: white;
+    padding: 0.6rem 1.2rem;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+ 
+.btn-primary:hover {
+    background-color: #2980b9;
+}
+ 
+/* Secondary Button Styling */
+.btn-secondary {
+    background-color: #e0e0e0;
+    color: #333;
+    padding: 0.6rem 1.2rem;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    cursor: pointer;
+}
+ 
+.btn-secondary:hover {
+    background-color: #ccc;
+}
+ 
+/* Table action buttons alignment */
+.actions-cell {
+    vertical-align: middle;
+}
+ 
+.table-actions {
+    display: flex;
+    flex-direction: row;
+    gap: 0.5rem;
+    align-items: center;
+    justify-content: flex-end;
+    height: 100%;
+}
+ 
+/* Make the small buttons compact icon buttons inside table */
+.table-actions .btn {
+    padding: 0;
+    width: 36px;
+    height: 36px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 6px;
+}
+ 
+.table-actions .btn svg {
+    width: 16px;
+    height: 16px;
+    color: #fff;
+}
+ 
+.table-actions .btn-edit svg { color: #fff; }
+.table-actions .btn-delete svg { color: #fff; }
+ 
+@media (max-width: 600px) {
+    .table-actions {
+        flex-direction: column;
+        align-items: flex-end;
+        gap: 0.4rem;
+    }
+    .table-actions .btn { padding: 0.35rem 0.6rem; }
+}
+ 
+.table-actions .btn { margin-left: 6px; }
+ 
+.table-container{
+    width: 100%;
+}
+ 
+#showSkillModal .modal-content {
+    width: 400px;
+}
+ 
+ 

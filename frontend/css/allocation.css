@@ -1,0 +1,46 @@
+/* Allocation specific styles */
+.info-box {
+    margin-top: 0.5rem;
+    padding: 0.75rem;
+    background-color: #f8f9fa;
+    border-left: 3px solid #3498db;
+    border-radius: 4px;
+    font-size: 0.9rem;
+    display: none;
+}
+
+.info-box.show {
+    display: block;
+}
+
+.allocation-warnings {
+    background-color: #fff3cd;
+    border: 1px solid #ffc107;
+    color: #856404;
+    padding: 1rem;
+    border-radius: 8px;
+    margin: 1rem 0;
+    display: none;
+}
+
+.allocation-warnings.show {
+    display: block;
+}
+
+.allocation-percentage-slider {
+    width: 100%;
+    margin-top: 0.5rem;
+}
+
+.allocation-timeline {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin: 1rem 0;
+}
+
+.timeline-date {
+    padding: 0.5rem 1rem;
+    background-color: #ecf0f1;
+    border-radius: 6px;
+}

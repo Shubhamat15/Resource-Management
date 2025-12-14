@@ -1,0 +1,70 @@
+﻿----- Exception Log -----
+Timestamp: 02-12-2025 14:58:34
+Request Path: /api/Allocation/GetAllAllocations
+Request Method: POST
+Status code : 500
+Exception Message: Attempted to divide by zero.
+Exception Type: DivideByZeroException
+-------------------------
+
+
+----- Exception Log -----
+Timestamp: 03-12-2025 03:59:55
+Request Path: /api/Employee/GetAllEmployees
+Request Method: POST
+Status code : 500
+Exception Message: Could not find stored procedure 'USP_GetAllEmployees'.
+Exception Type: SqlException
+-------------------------
+
+
+----- Exception Log -----
+Timestamp: 03-12-2025 04:31:19
+Request Path: /api/ProjectSkills/mapping
+Request Method: POST
+Status code : 500
+Exception Message: Unable to resolve service for type 'finalproject.Application.Interfaces.IProjectSkillsService' while attempting to activate 'finalproject.API.Controllers.ProjectSkillsController'.
+Exception Type: InvalidOperationException
+-------------------------
+
+
+----- Exception Log -----
+Timestamp: 04-12-2025 04:46:33
+Request Path: /api/ProjectSkills/project-skills
+Request Method: POST
+Status code : 500
+Exception Message: Unable to resolve service for type 'finalproject.Application.Interfaces.IProjectSkillsService' while attempting to activate 'finalproject.API.Controllers.ProjectSkillsController'.
+Exception Type: InvalidOperationException
+-------------------------
+
+
+----- Exception Log -----
+Timestamp: 04-12-2025 04:46:39
+Request Path: /api/ProjectSkills/project-skills
+Request Method: POST
+Status code : 500
+Exception Message: Unable to resolve service for type 'finalproject.Application.Interfaces.IProjectSkillsService' while attempting to activate 'finalproject.API.Controllers.ProjectSkillsController'.
+Exception Type: InvalidOperationException
+-------------------------
+
+
+----- Exception Log -----
+Timestamp: 04-12-2025 04:46:50
+Request Path: /api/ProjectSkills/project-skills
+Request Method: POST
+Status code : 500
+Exception Message: Unable to resolve service for type 'finalproject.Application.Interfaces.IProjectSkillsService' while attempting to activate 'finalproject.API.Controllers.ProjectSkillsController'.
+Exception Type: InvalidOperationException
+-------------------------
+
+
+----- Exception Log -----
+Timestamp: 05-12-2025 18:38:09
+Request Path: /api/Skill/Update
+Request Method: POST
+Status code : 500
+Exception Message: Procedure or function sp_UpdateSkill has too many arguments specified.
+Exception Type: SqlException
+-------------------------
+
+

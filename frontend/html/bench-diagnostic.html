@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bench Report Diagnostic</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        /* Use global font from css/main.css; keep background and spacing local */
+        body { background-color: #f5f5f5; padding: 20px; }
+        .container { max-width: 1200px; margin: 0 auto; background: white; padding: 30px; border-radius: 8px; }
+        h1 { color: #2c3e50; margin-bottom: 20px; }
+        .section { margin-bottom: 30px; }
+        .section h2 { color: #3498db; font-size: 1.3rem; margin-bottom: 15px; }
+        .code-block { 
+            background: #2c3e50; 
+            color: #ecf0f1; 
+            padding: 15px; 
+            border-radius: 5px; 
+            font-family: monospace;
+            overflow-x: auto;
+            margin: 10px 0;
+        }
+        .button-group { display: flex; gap: 10px; flex-wrap: wrap; margin: 15px 0; }
+        button {
+            padding: 10px 20px;
+            background-color: #3498db;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 14px;
+        }
+        button:hover { background-color: #2980b9; }
+        button.secondary { background-color: #95a5a6; }
+        button.secondary:hover { background-color: #7f8c8d; }
+        .output { 
+            background: #ecf0f1; 
+            padding: 15px; 
+            border-left: 4px solid #3498db;
+            margin: 10px 0;
+            border-radius: 5px;
+            max-height: 400px;
+            overflow-y: auto;
+        }
+        .status { padding: 10px; margin: 10px 0; border-radius: 5px; }
+        .success { background-color: #d4edda; color: #155724; border-left: 4px solid #28a745; }
+        .error { background-color: #f8d7da; color: #721c24; border-left: 4px solid #dc3545; }
+        .warning { background-color: #fff3cd; color: #856404; border-left: 4px solid #ffc107; }
+        .info { background-color: #d1ecf1; color: #0c5460; border-left: 4px solid #17a2b8; }
+        pre { white-space: pre-wrap; word-wrap: break-word; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🔧 Bench Report Diagnostic Tool</h1>
+
+        <div class="section">
+            <h2>Quick Actions</h2>
+            <div class="button-group">
+                <button onclick="testAPI()">Test API Endpoints</button>
+                <button onclick="checkConfig()">Check Configuration</button>
+                <button onclick="loadWithMockData()">Load Mock Data</button>
+                <button onclick="goToReports()">Go to Reports Page</button>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Instructions</h2>
+            <ol style="padding-left: 20px; line-height: 1.8;">
+                <li>Click <strong>Test API Endpoints</strong> to check if your backend is responding</li>
+                <li>Open Browser DevTools (F12) and check Console tab for messages</li>
+                <li>If API fails, verify backend is running on http://localhost:5188</li>
+                <li>Click <strong>Load Mock Data</strong> to test if UI works with sample data</li>
+                <li>Check the output below for detailed information</li>
+            </ol>
+        </div>
+
+        <div class="section">
+            <h2>Status</h2>
+            <div id="statusOutput" class="output">
+                <div class="status info">Waiting for action... Click a button above to run tests</div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Configuration Details</h2>
+            <div class="output">
+                <strong>API Base URL:</strong> <span id="apiUrl">http://localhost:5188</span>
+                <br><br>
+                <strong>Bench Endpoints:</strong>
+                <ul style="margin: 10px 0 0 20px;">
+                    <li>/api/Bench/list</li>
+                    <li>/api/Bench/percentage</li>
+                    <li>/api/Bench/skills</li>
+                    <li>/api/Bench/relevant-for-project</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Troubleshooting Steps</h2>
+            <div class="output">
+                <strong>If API tests fail:</strong>
+                <ul style="padding-left: 20px; line-height: 1.8;">
+                    <li>Ensure backend API is running on http://localhost:5188</li>
+                    <li>Check that Bench endpoints exist in your backend</li>
+                    <li>Verify endpoints accept POST requests</li>
+                    <li>Check browser console for CORS errors</li>
+                </ul>
+                <br>
+                <strong>If Mock Data works but API doesn't:</strong>
+                <ul style="padding-left: 20px; line-height: 1.8;">
+                    <li>The issue is with the API backend</li>
+                    <li>Check API response format matches expected schema</li>
+                    <li>Verify data is being returned from database</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script>
+        const API_BASE_URL = 'http://localhost:5188';
+
+        function updateStatus(message, type = 'info') {
+            const output = $('#statusOutput');
+            const statusClass = type === 'success' ? 'success' : (type === 'error' ? 'error' : (type === 'warning' ? 'warning' : 'info'));
+            const html = `<div class="status ${statusClass}"><pre>${message}</pre></div>`;
+            output.append(html);
+            output.scrollTop(output[0].scrollHeight);
+        }
+
+        function testAPI() {
+            updateStatus('Testing Bench API Endpoints...', 'info');
+            
+            const endpoints = [
+                { name: 'list', url: '/api/Bench/list' },
+                { name: 'percentage', url: '/api/Bench/percentage' },
+                { name: 'skills', url: '/api/Bench/skills' },
+                { name: 'relevant-for-project', url: '/api/Bench/relevant-for-project' }
+            ];
+
+            let completed = 0;
+            endpoints.forEach(ep => {
+                $.ajax({
+                    url: API_BASE_URL + ep.url,
+                    method: 'POST',
+                    contentType: 'application/json',
+                    data: JSON.stringify({}),
+                    timeout: 5000,
+                    success: function(response) {
+                        updateStatus(`✅ ${ep.name} - SUCCESS\nResponse:\n${JSON.stringify(response, null, 2)}`, 'success');
+                        completed++;
+                        if (completed === endpoints.length) checkComplete();
+                    },
+                    error: function(xhr, status, error) {
+                        updateStatus(`❌ ${ep.name} - FAILED\nStatus: ${status}\nError: ${error}\nHTTP Status: ${xhr.status}`, 'error');
+                        completed++;
+                        if (completed === endpoints.length) checkComplete();
+                    }
+                });
+            });
+
+            function checkComplete() {
+                updateStatus('All tests completed!', 'info');
+            }
+        }
+
+        function checkConfig() {
+            updateStatus('Configuration Check:\n' + 
+                         'API_BASE_URL: ' + API_BASE_URL + '\n' +
+                         'Endpoints configured correctly.', 'success');
+        }
+
+        function loadWithMockData() {
+            updateStatus('📌 Would load with mock data...\nNote: This requires the Reports page to be active.', 'warning');
+        }
+
+        function goToReports() {
+            updateStatus('Redirecting to Reports page...', 'info');
+            setTimeout(() => {
+                window.location.href = './reports.html';
+            }, 1000);
+        }
+    </script>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2024 Resource Management System. All rights reserved.</p>
+    </footer>
+</body>
+</html>

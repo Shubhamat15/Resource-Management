@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects - Resource Management</title>
+    <link rel="stylesheet" href="../css/main.css">
+    <link rel="stylesheet" href="../css/projects.css">
+    <style>
+        /* Loader styles */
+        #loader {
+            position: fixed;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(255, 255, 255, 0.9);
+            z-index: 9999;
+            display: none;
+            justify-content: center;
+            align-items: center;
+        }
+
+        #loader::after {
+            content: '';
+            width: 40px;
+            height: 40px;
+            border: 4px solid #f3f3f3;
+            border-top: 4px solid #3498db;
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        /* Alert/Message box styles */
+        .alert {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            z-index: 10000;
+            padding: 15px 20px;
+            border-radius: 4px;
+            margin-bottom: 10px;
+            max-width: 400px;
+            word-wrap: break-word;
+        }
+
+        .alert-success {
+            background-color: #d4edda;
+            color: #155724;
+            border: 1px solid #c3e6cb;
+        }
+
+        .alert-error {
+            background-color: #f8d7da;
+            color: #721c24;
+            border: 1px solid #f5c6cb;
+        }
+        /* Allocation modal tweaks: make large modal scrollable and style icon */
+        .modal-content.modal-large {
+            max-height: calc(100vh - 100px);
+            overflow: auto;
+            padding: 24px;
+        }
+
+        .modal-icon {
+            width: 72px;
+            height: 72px;
+            display: inline-block;
+            vertical-align: middle;
+            margin-right: 12px;
+        }
+
+        .allocation-info {
+            display: inline-block;
+            vertical-align: middle;
+            max-width: calc(100% - 96px);
+        }
+    </style>
+    <style>
+        /* Make allocation modal scrollable and constrained to viewport */
+        #allocationModal .modal-content.modal-large {
+            max-height: calc(100vh - 120px);
+            overflow-y: auto;
+            padding-bottom: 20px;
+        }
+
+        /* Ensure modal overlay still covers full screen when content scrolls */
+        #allocationModal {
+            display: none; /* default handled by JS */
+        }
+        #allocationModal .modal-content.modal-large .form-actions {
+            /* keep actions visible at bottom of modal content area */
+            margin-top: 1rem;
+        }
+        /* Dim assign button for inactive projects (still clickable to show message) */
+        .assign-disabled {
+            opacity: 0.6;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-brand">
+            <h2>Resource Management System</h2>
+        </div>
+        <ul class="nav-menu">
+            <li><a href="index.html">Dashboard</a></li>
+            <li><a href="employees.html">Employees</a></li>
+            <li><a href="projects.html" class="active">Projects</a></li>
+            <li><a href="skills.html">Skills</a></li>
+            <li><a href="allocations.html">Allocations</a></li>
+            <li><a href="reports.html">Reports</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <div class="page-header">
+            <h1>Project Management</h1>
+            <div style="display:flex;gap:8px;align-items:center;">
+                <button id="btnAddProject" class="btn btn-primary">
+                    <span>+</span> Create New Project
+                </button>
+                <button id="btnRelevantEmployees" class="btn btn-primary" title="Find relevant employees for a project">
+                    <span>+</span> Relevant Employees
+                </button>
+            </div>
+        </div>
+
+        <div class="search-filter">
+            <input type="text" id="searchProject" placeholder=" Search by project name or client...">
+            <select id="filterStatus">
+                <option value="">All Status</option>
+                <option value="Active">Active</option>
+                <option value="Not Started">NotStarted</option>
+                <option value="OnHold">OnHold</option> 
+                <option value="Inactive">Inactive</option>
+                <option value="Completed">Completed</option>
+            </select>
+        </div>
+
+        <div class="projects-container" id="projectCardsContainer">
+            <div class="text-center" style="padding: 2rem; grid-column: 1/-1;">Loading projects...</div>
+        </div>
+    </div>
+
+    <!-- Add/Edit Project Modal -->
+    <div id="projectModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2 id="modalTitle">Create Project</h2>
+            <form id="projectForm">
+                <input type="hidden" id="projectId">
+                
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="projectName">Project Name <span class="required">*</span></label>
+                        <input type="text" id="projectName" placeholder="Enter project name" required>
+                        <span class="error-message" id="errorProjectName"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="clientName">Client Name <span class="required">*</span></label>
+                        <input type="text" id="clientName" placeholder="Enter client name" required>
+                        <span class="error-message" id="errorClientName"></span>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="capacity">Team Capacity <span class="required">*</span></label>
+                        <input type="number" id="capacity" min="1" max="100" placeholder="Number of team members" required>
+                      <span class="error-message" id="errorCapacity"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="projectStatus">Status <span class="required">*</span></label>
+                        <select id="projectStatus" required>
+                            <option value="Active">Active</option>
+                            <option value="Inactive">Inactive</option>
+                            <option value="OnHold">OnHold</option>
+                            <option value="Completed">Completed</option>
+                            <option value="NotStarted">NotStarted</option>
+                        </select>
+                        <span class="error-message" id="errorProjectStatus"></span>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="startDate">Start Date <span class="required">*</span></label>
+                        <input type="date" id="startDate" required>
+                        <span class="error-message" id="errorStartDate"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="endDate">End Date</label>
+                        <input type="date" id="endDate" required>
+                        <span class="error-message" id="errorEndDate"></span>
+                    </div>
+                </div>
+
+                <div class="form-actions">
+                    <button type="submit" class="btn btn-primary">
+                        <span>💾</span> Save Project
+                    </button>
+                    <button type="button" class="btn btn-secondary" id="btnCancelProject">
+                        <span>❌</span> Cancel
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Loader and message box -->
+    <div id="loader"></div>
+
+    <!-- View Project Skills Modal (with inline add/remove) -->
+    <div id="skillsModal" class="modal">
+        <div class="modal-content" style="max-width: 700px;">
+            <span class="close" id="closeSkillsModal">&times;</span>
+            <h2 id="skillsModalTitle">Project Skills</h2>
+            <div id="skillsModalBody" style="padding: 1.5rem; background: #f9f9f9; border-radius: 6px; min-height: 250px;">
+                <p>Loading skills...</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Include Allocation Modal so projects page can assign employees directly -->
+    <link rel="stylesheet" href="../css/allocations.css">
+    <!-- Add Allocation Modal (copied from allocations.html) -->
+    <div id="allocationModal" class="modal">
+        <div class="modal-content modal-large">
+            <span class="close">&times;</span>
+            <h2 id="modalTitle">Assign Employee to Project</h2>
+            <form id="allocationForm">
+                
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="employeeId">Select Employee <span class="required">*</span></label>
+                        <select id="employeeId" required>
+                            <option value="">Choose Employee</option>
+                        </select>
+                        <span class="error-message" id="errorEmployeeId"></span>
+                        <div class="info-box" id="employeeInfo"></div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="allocationProjectName">Project <span class="required">*</span></label>
+                        <input type="text" id="allocationProjectName" readonly style="background:#f4f4f4;" />
+                        <input type="hidden" id="allocationProjectId" />
+                        <div class="info-box" id="allocationCapacityInfo" style="margin-top:8px;"></div>
+                        <span class="error-message" id="errorProjectId"></span>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="allocationStartDate">Start Date <span class="required">*</span></label>
+                        <input type="date" id="allocationStartDate" required>
+                        <span class="error-message" id="errorAllocationStartDate"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="allocationEndDate">End Date</label>
+                        <input type="date" id="allocationEndDate">
+                        <span class="error-message" id="errorAllocationEndDate"></span>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="allocationPercentage">Allocation Percentage <span class="required">*</span></label>
+                        <input type="number" id="allocationPercentage" min="1" max="100" value="100" required>
+                        <span class="helper-text">1-100%</span>
+                        <span class="error-message" id="errorAllocationPercentage"></span>
+                    </div>
+                    <div class="form-actions">
+                    <button type="submit" class="btn btn-primary">
+                        <span>✅</span> Assign to Project
+                    </button>
+                    <button  type="button" class="btn btn-secondary" id="btnCancelAllocation">
+                        <span>❌</span> Cancel
+                    </button>
+                </div>
+                </div>
+
+                <div class="allocation-warnings" id="allocationWarnings"></div>
+
+            </form>
+        </div>
+    </div>
+
+    <!-- Relevant Employees Modal -->
+    <div id="relevantEmployeesModal" class="modal">
+        <div class="modal-content modal-large">
+            <span class="close">&times;</span>
+            <h2>Relevant Employees</h2>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="relevantProjectSelect">Select Project</label>
+                    <select id="relevantProjectSelect">
+                        <option value="">Choose Project</option>
+                    </select>
+                </div>
+                <div class="form-group" style="align-self: end;">
+                    <button id="btnFindRelevantEmployees" class="btn btn-primary">Find</button>
+                </div>
+            </div>
+
+            <div class="table-container">
+                <table id="relevantEmployeesTable">
+                    <thead>
+                        <tr>
+                            <th>Employee Name</th>
+                            <th>Designation</th>
+                            <th>Experience</th>
+                            <th>Matched Skills</th>
+                            <th>Match %</th>
+                            <th>Availability</th>
+                        </tr>
+                    </thead>
+                    <tbody id="relevantEmployeesTableBody">
+                        <tr><td colspan="6" class="text-center">No data</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="allocation-warnings" id="relevantEmployeesWarnings" style="display:none;"></div>
+
+            <div class="form-actions" style="margin-top:12px;">
+                <button type="button" class="btn btn-secondary close">x</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-validate/1.19.5/jquery.validate.min.js"></script>
+    <script src="../js/config.js"></script>
+    <script src="../js/comman.js"></script>
+    <script src="../js/pagination.js"></script>
+    <script src="../js/validation.js"></script>
+    <script src="../js/allocation.js"></script>
+    <script src="../js/projects.js"></script>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2024 Resource Management System. All rights reserved.</p>
+    </footer>
+</body>
+</html>

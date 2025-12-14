@@ -1,0 +1,447 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\rahuraam.r\\Downloads\\FInalProject(Slab-1)\\finalprojectfrom_Rahuraam\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{88BC7DCE-B762-42AE-87B8-CD6787F728A0}|finalproject.csproj|c:\\users\\rahuraam.r\\downloads\\finalproject(slab-1)\\finalprojectfrom_rahuraam\\application\\dto\\skillsdto\\updateskilldto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88BC7DCE-B762-42AE-87B8-CD6787F728A0}|finalproject.csproj|solutionrelative:application\\dto\\skillsdto\\updateskilldto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88BC7DCE-B762-42AE-87B8-CD6787F728A0}|finalproject.csproj|c:\\users\\rahuraam.r\\downloads\\finalproject(slab-1)\\finalprojectfrom_rahuraam\\controllers\\skillcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88BC7DCE-B762-42AE-87B8-CD6787F728A0}|finalproject.csproj|solutionrelative:controllers\\skillcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88BC7DCE-B762-42AE-87B8-CD6787F728A0}|finalproject.csproj|c:\\users\\rahuraam.r\\downloads\\finalproject(slab-1)\\finalprojectfrom_rahuraam\\infrastructure\\repository\\skillrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88BC7DCE-B762-42AE-87B8-CD6787F728A0}|finalproject.csproj|solutionrelative:infrastructure\\repository\\skillrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88BC7DCE-B762-42AE-87B8-CD6787F728A0}|finalproject.csproj|c:\\users\\rahuraam.r\\downloads\\finalproject(slab-1)\\finalprojectfrom_rahuraam\\infrastructure\\repository\\employeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88BC7DCE-B762-42AE-87B8-CD6787F728A0}|finalproject.csproj|solutionrelative:infrastructure\\repository\\employeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88BC7DCE-B762-42AE-87B8-CD6787F728A0}|finalproject.csproj|c:\\users\\rahuraam.r\\downloads\\finalproject(slab-1)\\finalprojectfrom_rahuraam\\domian\\interfaces\\iskillrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88BC7DCE-B762-42AE-87B8-CD6787F728A0}|finalproject.csproj|solutionrelative:domian\\interfaces\\iskillrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88BC7DCE-B762-42AE-87B8-CD6787F728A0}|finalproject.csproj|c:\\users\\rahuraam.r\\downloads\\finalproject(slab-1)\\finalprojectfrom_rahuraam\\application\\services\\skillservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88BC7DCE-B762-42AE-87B8-CD6787F728A0}|finalproject.csproj|solutionrelative:application\\services\\skillservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88BC7DCE-B762-42AE-87B8-CD6787F728A0}|finalproject.csproj|c:\\users\\rahuraam.r\\downloads\\finalproject(slab-1)\\finalprojectfrom_rahuraam\\application\\interfaces\\iskillservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88BC7DCE-B762-42AE-87B8-CD6787F728A0}|finalproject.csproj|solutionrelative:application\\interfaces\\iskillservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88BC7DCE-B762-42AE-87B8-CD6787F728A0}|finalproject.csproj|c:\\users\\rahuraam.r\\downloads\\finalproject(slab-1)\\finalprojectfrom_rahuraam\\infrastructure\\repository\\employeeskillrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88BC7DCE-B762-42AE-87B8-CD6787F728A0}|finalproject.csproj|solutionrelative:infrastructure\\repository\\employeeskillrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88BC7DCE-B762-42AE-87B8-CD6787F728A0}|finalproject.csproj|c:\\users\\rahuraam.r\\downloads\\finalproject(slab-1)\\finalprojectfrom_rahuraam\\helper\\storedprocedures.cs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88BC7DCE-B762-42AE-87B8-CD6787F728A0}|finalproject.csproj|solutionrelative:helper\\storedprocedures.cs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88BC7DCE-B762-42AE-87B8-CD6787F728A0}|finalproject.csproj|c:\\users\\rahuraam.r\\downloads\\finalproject(slab-1)\\finalprojectfrom_rahuraam\\domian\\interfaces\\iemployeeskillrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88BC7DCE-B762-42AE-87B8-CD6787F728A0}|finalproject.csproj|solutionrelative:domian\\interfaces\\iemployeeskillrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88BC7DCE-B762-42AE-87B8-CD6787F728A0}|finalproject.csproj|c:\\users\\rahuraam.r\\downloads\\finalproject(slab-1)\\finalprojectfrom_rahuraam\\controllers\\employeeskillcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88BC7DCE-B762-42AE-87B8-CD6787F728A0}|finalproject.csproj|solutionrelative:controllers\\employeeskillcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88BC7DCE-B762-42AE-87B8-CD6787F728A0}|finalproject.csproj|c:\\users\\rahuraam.r\\downloads\\finalproject(slab-1)\\finalprojectfrom_rahuraam\\application\\interfaces\\iemployeeskillservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88BC7DCE-B762-42AE-87B8-CD6787F728A0}|finalproject.csproj|solutionrelative:application\\interfaces\\iemployeeskillservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88BC7DCE-B762-42AE-87B8-CD6787F728A0}|finalproject.csproj|c:\\users\\rahuraam.r\\downloads\\finalproject(slab-1)\\finalprojectfrom_rahuraam\\application\\services\\employeeskillservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88BC7DCE-B762-42AE-87B8-CD6787F728A0}|finalproject.csproj|solutionrelative:application\\services\\employeeskillservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88BC7DCE-B762-42AE-87B8-CD6787F728A0}|finalproject.csproj|c:\\users\\rahuraam.r\\downloads\\finalproject(slab-1)\\finalprojectfrom_rahuraam\\application\\dto\\employeeskilldto\\removeemployeeskilldto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88BC7DCE-B762-42AE-87B8-CD6787F728A0}|finalproject.csproj|solutionrelative:application\\dto\\employeeskilldto\\removeemployeeskilldto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88BC7DCE-B762-42AE-87B8-CD6787F728A0}|finalproject.csproj|c:\\users\\rahuraam.r\\downloads\\finalproject(slab-1)\\finalprojectfrom_rahuraam\\controllers\\allocationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88BC7DCE-B762-42AE-87B8-CD6787F728A0}|finalproject.csproj|solutionrelative:controllers\\allocationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88BC7DCE-B762-42AE-87B8-CD6787F728A0}|finalproject.csproj|c:\\users\\rahuraam.r\\downloads\\finalproject(slab-1)\\finalprojectfrom_rahuraam\\domian\\interfaces\\iallocationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88BC7DCE-B762-42AE-87B8-CD6787F728A0}|finalproject.csproj|solutionrelative:domian\\interfaces\\iallocationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88BC7DCE-B762-42AE-87B8-CD6787F728A0}|finalproject.csproj|c:\\users\\rahuraam.r\\downloads\\finalproject(slab-1)\\finalprojectfrom_rahuraam\\application\\services\\allocationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88BC7DCE-B762-42AE-87B8-CD6787F728A0}|finalproject.csproj|solutionrelative:application\\services\\allocationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88BC7DCE-B762-42AE-87B8-CD6787F728A0}|finalproject.csproj|c:\\users\\rahuraam.r\\downloads\\finalproject(slab-1)\\finalprojectfrom_rahuraam\\application\\interfaces\\iallocationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88BC7DCE-B762-42AE-87B8-CD6787F728A0}|finalproject.csproj|solutionrelative:application\\interfaces\\iallocationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88BC7DCE-B762-42AE-87B8-CD6787F728A0}|finalproject.csproj|c:\\users\\rahuraam.r\\downloads\\finalproject(slab-1)\\finalprojectfrom_rahuraam\\infrastructure\\repository\\allocationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88BC7DCE-B762-42AE-87B8-CD6787F728A0}|finalproject.csproj|solutionrelative:infrastructure\\repository\\allocationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88BC7DCE-B762-42AE-87B8-CD6787F728A0}|finalproject.csproj|c:\\users\\rahuraam.r\\downloads\\finalproject(slab-1)\\finalprojectfrom_rahuraam\\application\\dto\\allocationdto\\employeeallocationhistorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88BC7DCE-B762-42AE-87B8-CD6787F728A0}|finalproject.csproj|solutionrelative:application\\dto\\allocationdto\\employeeallocationhistorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88BC7DCE-B762-42AE-87B8-CD6787F728A0}|finalproject.csproj|c:\\users\\rahuraam.r\\downloads\\finalproject(slab-1)\\finalprojectfrom_rahuraam\\application\\dto\\reportanalysisdto\\getemployeeallohistorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88BC7DCE-B762-42AE-87B8-CD6787F728A0}|finalproject.csproj|solutionrelative:application\\dto\\reportanalysisdto\\getemployeeallohistorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88BC7DCE-B762-42AE-87B8-CD6787F728A0}|finalproject.csproj|c:\\users\\rahuraam.r\\downloads\\finalproject(slab-1)\\finalprojectfrom_rahuraam\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88BC7DCE-B762-42AE-87B8-CD6787F728A0}|finalproject.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88BC7DCE-B762-42AE-87B8-CD6787F728A0}|finalproject.csproj|c:\\users\\rahuraam.r\\downloads\\finalproject(slab-1)\\finalprojectfrom_rahuraam\\application\\dto\\projectdto\\projectupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88BC7DCE-B762-42AE-87B8-CD6787F728A0}|finalproject.csproj|solutionrelative:application\\dto\\projectdto\\projectupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\rahuraam.r\\AppData\\Local\\Temp\\.vsdbgsrc\\44aa595dc2a1078aa662bebf92f46ec0aa83d37961bfc5ec1f12f1b995219153\\AddressBinder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88BC7DCE-B762-42AE-87B8-CD6787F728A0}|finalproject.csproj|c:\\users\\rahuraam.r\\downloads\\finalproject(slab-1)\\finalprojectfrom_rahuraam\\middleware\\globalexceptionhandlermiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88BC7DCE-B762-42AE-87B8-CD6787F728A0}|finalproject.csproj|solutionrelative:middleware\\globalexceptionhandlermiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EmployeeRepository.cs",
+              "DocumentMoniker": "C:\\Users\\rahuraam.r\\Downloads\\FInalProject(Slab-1)\\finalprojectfrom_Rahuraam\\Infrastructure\\Repository\\EmployeeRepository.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Repository\\EmployeeRepository.cs",
+              "ToolTip": "C:\\Users\\rahuraam.r\\Downloads\\FInalProject(Slab-1)\\finalprojectfrom_Rahuraam\\Infrastructure\\Repository\\EmployeeRepository.cs",
+              "RelativeToolTip": "Infrastructure\\Repository\\EmployeeRepository.cs",
+              "ViewState": "AgIAAIoAAAAAAAAAAAAowI4AAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T13:04:31.518Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SkillRepository.cs",
+              "DocumentMoniker": "C:\\Users\\rahuraam.r\\Downloads\\FInalProject(Slab-1)\\finalprojectfrom_Rahuraam\\Infrastructure\\Repository\\SkillRepository.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Repository\\SkillRepository.cs",
+              "ToolTip": "C:\\Users\\rahuraam.r\\Downloads\\FInalProject(Slab-1)\\finalprojectfrom_Rahuraam\\Infrastructure\\Repository\\SkillRepository.cs",
+              "RelativeToolTip": "Infrastructure\\Repository\\SkillRepository.cs",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAcwE8AAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T13:03:12.439Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ISkillRepository.cs",
+              "DocumentMoniker": "C:\\Users\\rahuraam.r\\Downloads\\FInalProject(Slab-1)\\finalprojectfrom_Rahuraam\\Domian\\Interfaces\\ISkillRepository.cs",
+              "RelativeDocumentMoniker": "Domian\\Interfaces\\ISkillRepository.cs",
+              "ToolTip": "C:\\Users\\rahuraam.r\\Downloads\\FInalProject(Slab-1)\\finalprojectfrom_Rahuraam\\Domian\\Interfaces\\ISkillRepository.cs",
+              "RelativeToolTip": "Domian\\Interfaces\\ISkillRepository.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T13:03:04.738Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SkillController.cs",
+              "DocumentMoniker": "C:\\Users\\rahuraam.r\\Downloads\\FInalProject(Slab-1)\\finalprojectfrom_Rahuraam\\Controllers\\SkillController.cs",
+              "RelativeDocumentMoniker": "Controllers\\SkillController.cs",
+              "ToolTip": "C:\\Users\\rahuraam.r\\Downloads\\FInalProject(Slab-1)\\finalprojectfrom_Rahuraam\\Controllers\\SkillController.cs",
+              "RelativeToolTip": "Controllers\\SkillController.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T13:02:58.06Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ISkillService.cs",
+              "DocumentMoniker": "C:\\Users\\rahuraam.r\\Downloads\\FInalProject(Slab-1)\\finalprojectfrom_Rahuraam\\Application\\Interfaces\\ISkillService.cs",
+              "RelativeDocumentMoniker": "Application\\Interfaces\\ISkillService.cs",
+              "ToolTip": "C:\\Users\\rahuraam.r\\Downloads\\FInalProject(Slab-1)\\finalprojectfrom_Rahuraam\\Application\\Interfaces\\ISkillService.cs",
+              "RelativeToolTip": "Application\\Interfaces\\ISkillService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T13:02:42.134Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UpdateSkillDto.cs",
+              "DocumentMoniker": "C:\\Users\\rahuraam.r\\Downloads\\FInalProject(Slab-1)\\finalprojectfrom_Rahuraam\\Application\\DTO\\SkillsDto\\UpdateSkillDto.cs",
+              "RelativeDocumentMoniker": "Application\\DTO\\SkillsDto\\UpdateSkillDto.cs",
+              "ToolTip": "C:\\Users\\rahuraam.r\\Downloads\\FInalProject(Slab-1)\\finalprojectfrom_Rahuraam\\Application\\DTO\\SkillsDto\\UpdateSkillDto.cs",
+              "RelativeToolTip": "Application\\DTO\\SkillsDto\\UpdateSkillDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T13:02:02.726Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "EmployeeSkillRepository.cs",
+              "DocumentMoniker": "C:\\Users\\rahuraam.r\\Downloads\\FInalProject(Slab-1)\\finalprojectfrom_Rahuraam\\Infrastructure\\Repository\\EmployeeSkillRepository.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Repository\\EmployeeSkillRepository.cs",
+              "ToolTip": "C:\\Users\\rahuraam.r\\Downloads\\FInalProject(Slab-1)\\finalprojectfrom_Rahuraam\\Infrastructure\\Repository\\EmployeeSkillRepository.cs",
+              "RelativeToolTip": "Infrastructure\\Repository\\EmployeeSkillRepository.cs",
+              "ViewState": "AgIAAEkAAAAAAAAAAAAuwFAAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T12:04:55.992Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IEmployeeSkillRepository.cs",
+              "DocumentMoniker": "C:\\Users\\rahuraam.r\\Downloads\\FInalProject(Slab-1)\\finalprojectfrom_Rahuraam\\Domian\\Interfaces\\IEmployeeSkillRepository.cs",
+              "RelativeDocumentMoniker": "Domian\\Interfaces\\IEmployeeSkillRepository.cs",
+              "ToolTip": "C:\\Users\\rahuraam.r\\Downloads\\FInalProject(Slab-1)\\finalprojectfrom_Rahuraam\\Domian\\Interfaces\\IEmployeeSkillRepository.cs",
+              "RelativeToolTip": "Domian\\Interfaces\\IEmployeeSkillRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T11:58:38.083Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "EmployeeSkillController.cs",
+              "DocumentMoniker": "C:\\Users\\rahuraam.r\\Downloads\\FInalProject(Slab-1)\\finalprojectfrom_Rahuraam\\Controllers\\EmployeeSkillController.cs",
+              "RelativeDocumentMoniker": "Controllers\\EmployeeSkillController.cs",
+              "ToolTip": "C:\\Users\\rahuraam.r\\Downloads\\FInalProject(Slab-1)\\finalprojectfrom_Rahuraam\\Controllers\\EmployeeSkillController.cs",
+              "RelativeToolTip": "Controllers\\EmployeeSkillController.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAYwDEAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T11:55:20.177Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IEmployeeSkillService.cs",
+              "DocumentMoniker": "C:\\Users\\rahuraam.r\\Downloads\\FInalProject(Slab-1)\\finalprojectfrom_Rahuraam\\Application\\Interfaces\\IEmployeeSkillService.cs",
+              "RelativeDocumentMoniker": "Application\\Interfaces\\IEmployeeSkillService.cs",
+              "ToolTip": "C:\\Users\\rahuraam.r\\Downloads\\FInalProject(Slab-1)\\finalprojectfrom_Rahuraam\\Application\\Interfaces\\IEmployeeSkillService.cs",
+              "RelativeToolTip": "Application\\Interfaces\\IEmployeeSkillService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T11:43:46.632Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "EmployeeSkillService.cs",
+              "DocumentMoniker": "C:\\Users\\rahuraam.r\\Downloads\\FInalProject(Slab-1)\\finalprojectfrom_Rahuraam\\Application\\Services\\EmployeeSkillService.cs",
+              "RelativeDocumentMoniker": "Application\\Services\\EmployeeSkillService.cs",
+              "ToolTip": "C:\\Users\\rahuraam.r\\Downloads\\FInalProject(Slab-1)\\finalprojectfrom_Rahuraam\\Application\\Services\\EmployeeSkillService.cs",
+              "RelativeToolTip": "Application\\Services\\EmployeeSkillService.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAA3wDgAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T11:43:33.02Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "RemoveEmployeeSkillDTO.cs",
+              "DocumentMoniker": "C:\\Users\\rahuraam.r\\Downloads\\FInalProject(Slab-1)\\finalprojectfrom_Rahuraam\\Application\\DTO\\EmployeeSkillDto\\RemoveEmployeeSkillDTO.cs",
+              "RelativeDocumentMoniker": "Application\\DTO\\EmployeeSkillDto\\RemoveEmployeeSkillDTO.cs",
+              "ToolTip": "C:\\Users\\rahuraam.r\\Downloads\\FInalProject(Slab-1)\\finalprojectfrom_Rahuraam\\Application\\DTO\\EmployeeSkillDto\\RemoveEmployeeSkillDTO.cs",
+              "RelativeToolTip": "Application\\DTO\\EmployeeSkillDto\\RemoveEmployeeSkillDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T11:42:16.552Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "StoredProcedures.cs.cs",
+              "DocumentMoniker": "C:\\Users\\rahuraam.r\\Downloads\\FInalProject(Slab-1)\\finalprojectfrom_Rahuraam\\Helper\\StoredProcedures.cs.cs",
+              "RelativeDocumentMoniker": "Helper\\StoredProcedures.cs.cs",
+              "ToolTip": "C:\\Users\\rahuraam.r\\Downloads\\FInalProject(Slab-1)\\finalprojectfrom_Rahuraam\\Helper\\StoredProcedures.cs.cs",
+              "RelativeToolTip": "Helper\\StoredProcedures.cs.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwBsAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T10:12:08.377Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AllocationController.cs",
+              "DocumentMoniker": "C:\\Users\\rahuraam.r\\Downloads\\FInalProject(Slab-1)\\finalprojectfrom_Rahuraam\\Controllers\\AllocationController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AllocationController.cs",
+              "ToolTip": "C:\\Users\\rahuraam.r\\Downloads\\FInalProject(Slab-1)\\finalprojectfrom_Rahuraam\\Controllers\\AllocationController.cs",
+              "RelativeToolTip": "Controllers\\AllocationController.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAcwHgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T10:07:01.462Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AllocationService.cs",
+              "DocumentMoniker": "C:\\Users\\rahuraam.r\\Downloads\\FInalProject(Slab-1)\\finalprojectfrom_Rahuraam\\Application\\Services\\AllocationService.cs",
+              "RelativeDocumentMoniker": "Application\\Services\\AllocationService.cs",
+              "ToolTip": "C:\\Users\\rahuraam.r\\Downloads\\FInalProject(Slab-1)\\finalprojectfrom_Rahuraam\\Application\\Services\\AllocationService.cs",
+              "RelativeToolTip": "Application\\Services\\AllocationService.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAYwEoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T10:04:10.444Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "IAllocationservice.cs",
+              "DocumentMoniker": "C:\\Users\\rahuraam.r\\Downloads\\FInalProject(Slab-1)\\finalprojectfrom_Rahuraam\\Application\\Interfaces\\IAllocationservice.cs",
+              "RelativeDocumentMoniker": "Application\\Interfaces\\IAllocationservice.cs",
+              "ToolTip": "C:\\Users\\rahuraam.r\\Downloads\\FInalProject(Slab-1)\\finalprojectfrom_Rahuraam\\Application\\Interfaces\\IAllocationservice.cs",
+              "RelativeToolTip": "Application\\Interfaces\\IAllocationservice.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T10:03:32.423Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "AllocationRepository.cs",
+              "DocumentMoniker": "C:\\Users\\rahuraam.r\\Downloads\\FInalProject(Slab-1)\\finalprojectfrom_Rahuraam\\Infrastructure\\Repository\\AllocationRepository.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Repository\\AllocationRepository.cs",
+              "ToolTip": "C:\\Users\\rahuraam.r\\Downloads\\FInalProject(Slab-1)\\finalprojectfrom_Rahuraam\\Infrastructure\\Repository\\AllocationRepository.cs",
+              "RelativeToolTip": "Infrastructure\\Repository\\AllocationRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAMMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T09:59:40.674Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "IAllocationRepository.cs",
+              "DocumentMoniker": "C:\\Users\\rahuraam.r\\Downloads\\FInalProject(Slab-1)\\finalprojectfrom_Rahuraam\\Domian\\Interfaces\\IAllocationRepository.cs",
+              "RelativeDocumentMoniker": "Domian\\Interfaces\\IAllocationRepository.cs",
+              "ToolTip": "C:\\Users\\rahuraam.r\\Downloads\\FInalProject(Slab-1)\\finalprojectfrom_Rahuraam\\Domian\\Interfaces\\IAllocationRepository.cs",
+              "RelativeToolTip": "Domian\\Interfaces\\IAllocationRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T09:59:24.808Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "EmployeeAllocationHistoryDTO.cs",
+              "DocumentMoniker": "C:\\Users\\rahuraam.r\\Downloads\\FInalProject(Slab-1)\\finalprojectfrom_Rahuraam\\Application\\DTO\\AllocationDTO\\EmployeeAllocationHistoryDTO.cs",
+              "RelativeDocumentMoniker": "Application\\DTO\\AllocationDTO\\EmployeeAllocationHistoryDTO.cs",
+              "ToolTip": "C:\\Users\\rahuraam.r\\Downloads\\FInalProject(Slab-1)\\finalprojectfrom_Rahuraam\\Application\\DTO\\AllocationDTO\\EmployeeAllocationHistoryDTO.cs",
+              "RelativeToolTip": "Application\\DTO\\AllocationDTO\\EmployeeAllocationHistoryDTO.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAcwBwAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T09:47:05.429Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "GetEmployeeAlloHistoryDTO.cs",
+              "DocumentMoniker": "C:\\Users\\rahuraam.r\\Downloads\\FInalProject(Slab-1)\\finalprojectfrom_Rahuraam\\Application\\DTO\\ReportAnalysisDTO\\GetEmployeeAlloHistoryDTO.cs",
+              "RelativeDocumentMoniker": "Application\\DTO\\ReportAnalysisDTO\\GetEmployeeAlloHistoryDTO.cs",
+              "ToolTip": "C:\\Users\\rahuraam.r\\Downloads\\FInalProject(Slab-1)\\finalprojectfrom_Rahuraam\\Application\\DTO\\ReportAnalysisDTO\\GetEmployeeAlloHistoryDTO.cs",
+              "RelativeToolTip": "Application\\DTO\\ReportAnalysisDTO\\GetEmployeeAlloHistoryDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T07:20:19.357Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ProjectUpdateDto.cs",
+              "DocumentMoniker": "C:\\Users\\rahuraam.r\\Downloads\\FInalProject(Slab-1)\\finalprojectfrom_Rahuraam\\Application\\DTO\\ProjectDto\\ProjectUpdateDto.cs",
+              "RelativeDocumentMoniker": "Application\\DTO\\ProjectDto\\ProjectUpdateDto.cs",
+              "ToolTip": "C:\\Users\\rahuraam.r\\Downloads\\FInalProject(Slab-1)\\finalprojectfrom_Rahuraam\\Application\\DTO\\ProjectDto\\ProjectUpdateDto.cs",
+              "RelativeToolTip": "Application\\DTO\\ProjectDto\\ProjectUpdateDto.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABwAAABUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T04:52:30.929Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "AddressBinder.cs",
+              "DocumentMoniker": "C:\\Users\\rahuraam.r\\AppData\\Local\\Temp\\.vsdbgsrc\\44aa595dc2a1078aa662bebf92f46ec0aa83d37961bfc5ec1f12f1b995219153\\AddressBinder.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\AppData\\Local\\Temp\\.vsdbgsrc\\44aa595dc2a1078aa662bebf92f46ec0aa83d37961bfc5ec1f12f1b995219153\\AddressBinder.cs",
+              "ToolTip": "C:\\Users\\rahuraam.r\\AppData\\Local\\Temp\\.vsdbgsrc\\44aa595dc2a1078aa662bebf92f46ec0aa83d37961bfc5ec1f12f1b995219153\\AddressBinder.cs [Read Only]",
+              "RelativeToolTip": "..\\..\\..\\AppData\\Local\\Temp\\.vsdbgsrc\\44aa595dc2a1078aa662bebf92f46ec0aa83d37961bfc5ec1f12f1b995219153\\AddressBinder.cs [Read Only]",
+              "ViewState": "AgIAAJgAAAAAAAAAAIAwwKYAAABUAAAAAQAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T04:35:16.258Z",
+              "EditorCaption": " [Read Only]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "GlobalExceptionHandlerMiddleware.cs",
+              "DocumentMoniker": "C:\\Users\\rahuraam.r\\Downloads\\FInalProject(Slab-1)\\finalprojectfrom_Rahuraam\\Middleware\\GlobalExceptionHandlerMiddleware.cs",
+              "RelativeDocumentMoniker": "Middleware\\GlobalExceptionHandlerMiddleware.cs",
+              "ToolTip": "C:\\Users\\rahuraam.r\\Downloads\\FInalProject(Slab-1)\\finalprojectfrom_Rahuraam\\Middleware\\GlobalExceptionHandlerMiddleware.cs",
+              "RelativeToolTip": "Middleware\\GlobalExceptionHandlerMiddleware.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAqwEQAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T12:08:04.923Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SkillService.cs",
+              "DocumentMoniker": "C:\\Users\\rahuraam.r\\Downloads\\FInalProject(Slab-1)\\finalprojectfrom_Rahuraam\\Application\\Services\\SkillService.cs",
+              "RelativeDocumentMoniker": "Application\\Services\\SkillService.cs",
+              "ToolTip": "C:\\Users\\rahuraam.r\\Downloads\\FInalProject(Slab-1)\\finalprojectfrom_Rahuraam\\Application\\Services\\SkillService.cs",
+              "RelativeToolTip": "Application\\Services\\SkillService.cs",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAAAEcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T09:33:10.041Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\rahuraam.r\\Downloads\\FInalProject(Slab-1)\\finalprojectfrom_Rahuraam\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\rahuraam.r\\Downloads\\FInalProject(Slab-1)\\finalprojectfrom_Rahuraam\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADUAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T14:51:24.732Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

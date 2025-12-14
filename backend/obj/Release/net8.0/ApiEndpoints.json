@@ -1,0 +1,484 @@
+[
+  {
+    "ContainingType": "finalproject.Controllers.AllocationController",
+    "Method": "AllocateEmployee",
+    "RelativePath": "api/Allocation/Allocate",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "finalproject.Application.DTO.AllocationDTO.AllocateEmployeeDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "finalproject.Controllers.AllocationController",
+    "Method": "EndAllocation",
+    "RelativePath": "api/Allocation/EndAllocation",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "finalproject.Application.DTO.AllocationDTO.EndAllocationDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "finalproject.Controllers.AllocationController",
+    "Method": "GetAllAllocations",
+    "RelativePath": "api/Allocation/GetAllAllocations",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "finalproject.Controllers.AllocationController",
+    "Method": "GetAllocationHistory",
+    "RelativePath": "api/Allocation/GetAllocationHistory/{employeeId}",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "employeeId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "finalproject.API.Controllers.BenchController",
+    "Method": "GetBenchEmployeesList",
+    "RelativePath": "api/Bench/list",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "finalproject.API.Controllers.BenchController",
+    "Method": "GetBenchPercentage",
+    "RelativePath": "api/Bench/percentage",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "finalproject.API.Controllers.BenchController",
+    "Method": "GetRelevantEmployeesForProject",
+    "RelativePath": "api/Bench/relevant-for-project",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "finalproject.Application.DTO.BenchDTO.GetRelevantEmployeesForProjectRequestDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "finalproject.API.Controllers.BenchController",
+    "Method": "GetBenchSkills",
+    "RelativePath": "api/Bench/skills",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "finalproject.API.Controllers.EmployeeSkillController",
+    "Method": "AddSkillToEmployee",
+    "RelativePath": "api/employee-skill/add-skill",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "finalproject.Application.DTO.EmployeeSkillDTO.AddSkillToEmployeeDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "finalproject.Application.DTO.ResponseDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "finalproject.API.Controllers.EmployeeSkillController",
+    "Method": "GetEmployeeSkills",
+    "RelativePath": "api/employee-skill/get-skills",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "employeeId",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "finalproject.Application.DTO.EmployeeSkillDto.GetEmployeeSkillsResponseDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "finalproject.API.Controllers.EmployeeSkillController",
+    "Method": "RemoveSkilltoEmployee",
+    "RelativePath": "api/employee-skill/remove-skill",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "finalproject.Application.DTO.EmployeeSkillDto.RemoveEmployeeSkillDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "finalproject.Application.DTO.ResponseDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "finalProject.Controller.EmployeeController",
+    "Method": "CreateEmployee",
+    "RelativePath": "api/Employee/create",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "finalproject.Application.DTO.EmployeeDTO.CreateEmployeeDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "finalProject.Controller.EmployeeController",
+    "Method": "DeleteEmployee",
+    "RelativePath": "api/Employee/Delete/{id}",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "finalProject.Controller.EmployeeController",
+    "Method": "GetAllEmployees",
+    "RelativePath": "api/Employee/GetAllEmployees",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "finalProject.Controller.EmployeeController",
+    "Method": "GetEmployeeById",
+    "RelativePath": "api/Employee/GetById/{id}",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "finalProject.Controller.EmployeeController",
+    "Method": "UpdateEmployee",
+    "RelativePath": "api/Employee/UpdateEmployee",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "finalproject.Application.DTO.EmployeeDTO.UpdateEmployeeDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "finalproject.Controllers.ProjectController",
+    "Method": "AddProject",
+    "RelativePath": "api/Project/Add",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "finalproject.Application.DTO.ProjectDto.ProjectAddDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "finalproject.Controllers.ProjectController",
+    "Method": "DeleteProject",
+    "RelativePath": "api/Project/Delete",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "finalproject.Application.DTO.ProjectDto.ProjectDeleteDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "finalproject.Controllers.ProjectController",
+    "Method": "GetAllProjects",
+    "RelativePath": "api/Project/GetAll",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "finalproject.Controllers.ProjectController",
+    "Method": "GetProjectById",
+    "RelativePath": "api/Project/GetById",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "ProjectID",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "finalproject.Controllers.ProjectController",
+    "Method": "UpdateProject",
+    "RelativePath": "api/Project/Update",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "finalproject.Application.DTO.ProjectDto.ProjectUpdateDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "finalproject.API.Controllers.ProjectSkillsController",
+    "Method": "AddSkillToProject",
+    "RelativePath": "api/ProjectSkills/add-skill",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "finalproject.Application.DTO.ProjectDTO.AddSkillToProjectDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "finalproject.API.Controllers.ProjectSkillsController",
+    "Method": "GetProjectSkillMapping",
+    "RelativePath": "api/ProjectSkills/mapping",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "finalproject.API.Controllers.ProjectSkillsController",
+    "Method": "GetProjectSkills",
+    "RelativePath": "api/ProjectSkills/project-skills",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "projectId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "finalproject.API.Controllers.ProjectSkillsController",
+    "Method": "RemoveSkillFromProject",
+    "RelativePath": "api/ProjectSkills/remove-skill",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "finalproject.Application.DTO.ProjectDTO.RemoveSkillFromProjectDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "finalproject.Controllers.ReportController",
+    "Method": "GetEmployeeAllocationHistory",
+    "RelativePath": "api/Report/History/{employeeId}",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "employeeId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "finalproject.Controllers.ReportController",
+    "Method": "GetProjectUtilizationReport",
+    "RelativePath": "api/Report/ProjectUtilization",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "finalproject.Controllers.ReportController",
+    "Method": "GetSkillAvailReport",
+    "RelativePath": "api/Report/SkillAvailability",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "finalproject.Controllers.SkillController",
+    "Method": "AddSkill",
+    "RelativePath": "api/Skill/Add",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "finalproject.Application.DTO.SkillsDto.AddSkillDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "finalproject.Controllers.SkillController",
+    "Method": "DeleteSkill",
+    "RelativePath": "api/Skill/Delete",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "finalproject.Application.DTO.SkillsDto.DeleteSkillDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "finalproject.Controllers.SkillController",
+    "Method": "GetAllSkills",
+    "RelativePath": "api/Skill/GetAll",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "finalproject.Controllers.SkillController",
+    "Method": "UpdateSkill",
+    "RelativePath": "api/Skill/Update",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "finalproject.Application.DTO.SkillsDto.UpdateSkillDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

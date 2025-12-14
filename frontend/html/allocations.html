@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Allocations - Resource Management</title>
+    <link rel="stylesheet" href="../css/main.css">
+    <link rel="stylesheet" href="../css/allocations.css">
+    <style>
+        /* Make validation errors more visible */
+        .error-message { color: #c62828; font-size: 0.95rem; display: block; margin-top: 6px; }
+        .allocation-warnings { color: #8a1f1f; background: #fff0f0; padding: 8px 12px; border-left: 4px solid #f44336; margin: 12px 0; display: none; }
+        .allocation-warnings.show { display: block; }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-brand">
+            <h2>Resource Management System</h2>
+        </div>
+        <ul class="nav-menu">
+            <li><a href="index.html">Dashboard</a></li>
+            <li><a href="employees.html">Employees</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="skills.html">Skills</a></li>
+            <li><a href="allocations.html" class="active">Allocations</a></li>
+            <li><a href="reports.html">Reports</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <div class="page-header">
+            <h1>Resource Allocation</h1>
+            <div class="header-actions">
+            </div>
+        </div>
+
+        <div class="search-filter">
+            <input type="text" id="searchAllocation" placeholder=" Search by employee or project...">
+            <select id="filterProject">
+                <option value="">All Projects</option>
+            </select>
+        </div>
+
+        <div class="table-container">
+            <table id="allocationTable">
+                <thead>
+                    <tr>
+                        <th>Allocation ID</th>
+                        <th>Employee Name</th>
+                        <th>Project Name</th>
+                        <th>Client</th>
+                        <th>Start Date</th>
+                        <th>End Date</th>
+                        <th>Allocation %</th>
+                        <th>Duration (Days)</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody id="allocationTableBody">
+                    <tr>
+                        <td colspan="9" class="text-center">Loading allocations...</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <!-- Add Allocation Modal -->
+    <div id="allocationModal" class="modal">
+        <div class="modal-content modal-large">
+            <span class="close">&times;</span>
+            <h2 id="modalTitle">Assign Employee to Project</h2>
+            <form id="allocationForm">
+                
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="employeeId">Select Employee <span class="required">*</span></label>
+                        <select id="employeeId" required>
+                            <option value="">Choose Employee</option>
+                        </select>
+                        <span class="error-message" id="errorEmployeeId"></span>
+                        <div class="info-box" id="employeeInfo"></div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="projectId">Select Project <span class="required">*</span></label>
+                        <select id="projectId" required>
+                            <option value="">Choose Project</option>
+                        </select>
+                        <span class="error-message" id="errorProjectId"></span>
+                        <div class="info-box" id="projectInfo"></div>
+                        <div class="info-box" id="allocationCapacityInfo" style="margin-top:8px;"></div>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="allocationStartDate">Start Date <span class="required">*</span></label>
+                        <input type="date" id="allocationStartDate" required>
+                        <span class="error-message" id="errorAllocationStartDate"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="allocationEndDate">End Date</label>
+                        <input type="date" id="allocationEndDate">
+                        <span class="error-message" id="errorAllocationEndDate"></span>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="allocationPercentage">Allocation Percentage <span class="required">*</span></label>
+                        <input type="number" id="allocationPercentage" min="1" max="100" value="100" required>
+                        <span class="helper-text">1-100%</span>
+                        <span class="error-message" id="errorAllocationPercentage"></span>
+                    </div>
+                    <div class="form-actions">
+                    <button type="submit" class="btn btn-primary">
+                        <span>✅</span> Assign to Project
+                    </button>
+                    <button  type="button" class="btn btn-secondary" id="btnCancelAllocation">
+                        <span>❌</span> Cancel
+                    </button>
+                </div>
+                </div>
+
+                <div class="allocation-warnings" id="allocationWarnings"></div>
+
+               
+            </form>
+        </div>
+    </div>
+
+    <!-- Relevant Employees Modal -->
+    <div id="relevantEmployeesModal" class="modal">
+        <div class="modal-content modal-large">
+            <span class="close">&times;</span>
+            <h2>Relevant Employees</h2>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="relevantProjectSelect">Select Project</label>
+                    <select id="relevantProjectSelect">
+                        <option value="">Choose Project</option>
+                    </select>
+                </div>
+                <div class="form-group" style="align-self: end;">
+                    <button id="btnFindRelevantEmployees" class="btn btn-primary">Find</button>
+                </div>
+            </div>
+
+            <div class="table-container">
+                <table id="relevantEmployeesTable">
+                    <thead>
+                        <tr>
+                            <th>Employee Name</th>
+                            <th>Designation</th>
+                            <th>Experience</th>
+                            <th>Matched Skills</th>
+                            <th>Match %</th>
+                            <th>Availability</th>
+                        </tr>
+                    </thead>
+                    <tbody id="relevantEmployeesTableBody">
+                        <tr><td colspan="6" class="text-center">No data</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="allocation-warnings" id="relevantEmployeesWarnings" style="display:none;"></div>
+
+            <div class="form-actions" style="margin-top:12px;">
+                <button type="button" class="btn btn-secondary close">x</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- End Allocation Modal -->
+    <div id="endAllocationModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>End Allocation</h2>
+            <form id="endAllocationForm">
+                <div class="form-group">
+                    <label>Employee</label>
+                    <p id="endAllocationEmployeeName" style="font-weight: bold; margin: 5px 0;"></p>
+                </div>
+
+                <div class="form-group">
+                    <label>Project</label>
+                    <p id="endAllocationProjectName" style="font-weight: bold; margin: 5px 0;"></p>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Start Date</label>
+                        <p id="endAllocationStartDate" style="margin: 5px 0;"></p>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Current End Date</label>
+                        <p id="endAllocationCurrentEndDate" style="margin: 5px 0;"></p>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="newEndDate">New End Date <span class="required">*</span></label>
+                    <input type="date" id="newEndDate" required>
+                    <span class="helper-text">Select a date to end this allocation</span>
+                    <span class="error-message" id="errorNewEndDate"></span>
+                </div>
+
+                <div class="allocation-warnings" id="endAllocationWarnings"></div>
+
+                <div class="form-actions">
+                    <button type="submit" class="btn btn-primary">
+                        <span>✅</span> End Allocation
+                    </button>
+                    <button type="button" class="btn btn-secondary" id="btnCancelEndAllocation">
+                        <span>❌</span> Cancel
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-validate/1.19.5/jquery.validate.min.js"></script>
+    <script src="../js/config.js"></script>
+    <script src="../js/comman.js"></script>
+    <script src="../js/pagination.js"></script>
+    <script src="../js/validation.js"></script>
+    <script src="../js/allocation.js"></script>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2024 Resource Management System. All rights reserved.</p>
+    </footer>
+</body>
+</html>

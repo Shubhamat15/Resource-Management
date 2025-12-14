@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resource Management System - Dashboard</title>
+    <link rel="stylesheet" href="../css/main.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-brand">
+            <h2>Resource Management System</h2>
+        </div>
+        <ul class="nav-menu">
+            <li><a href="index.html" class="active">Dashboard</a></li>
+            <li><a href="employees.html">Employees</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="skills.html">Skills</a></li>
+            <li><a href="allocations.html">Allocations</a></li>
+            <li><a href="reports.html">Reports</a></li>
+        </ul>
+    </nav>
+ 
+    <div class="container">
+        <div class="hero-section">
+            <h1>Welcome to Resource Management System</h1>
+            <p>Efficiently manage your employees, projects, and resource allocations</p>
+           
+            <div class="dashboard-cards">
+                <div class="card card-blue">
+                    <div class="card-icon">👥</div>
+                    <h3>Total Employees</h3>
+                    <p class="card-number" id="totalEmployees">
+                        <span class="loading">Loading...</span>
+                    </p>
+                </div>
+                <div class="card card-green">
+                    <div class="card-icon">📊</div>
+                    <h3>Active Projects</h3>
+                    <p class="card-number" id="activeProjects">
+                        <span class="loading">Loading...</span>
+                    </p>
+                </div>
+                <div class="card card-orange">
+                    <div class="card-icon">👨🏻‍💻👩🏻‍💻</div>
+                    <h3>Bench Employees</h3>
+                    <p class="card-number" id="benchEmployees">
+                        <span class="loading">Loading...</span>
+                    </p>
+                </div>
+                <div class="card card-purple">
+                    <div class="card-icon">📈</div>
+                    <h3>Utilization Rate</h3>
+                    <p class="card-number" id="utilizationRate">
+                        <span class="loading">Loading...</span>
+                    </p>
+                </div>
+            </div>
+ 
+            <div class="quick-actions">
+                <h2>Quick Actions</h2>
+                <div class="action-buttons">
+                    <a href="employees.html" class="action-btn">
+                        <span class="action-icon">➕</span>
+                        <span>Add Employee</span>
+                    </a>
+                    <a href="projects.html" class="action-btn">
+                        <span class="action-icon">📁</span>
+                        <span>Create Project</span>
+                    </a>
+                    <a href="allocations.html" class="action-btn">
+                        <span class="action-icon">🔗</span>
+                        <span>Assign Resources</span>
+                    </a>
+                    <a href="reports.html" class="action-btn">
+                        <span class="action-icon">📋</span>
+                        <span>View Reports</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+ 
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="../js/config.js"></script>
+    <script src="../js/comman.js"></script>
+    <script>
+       
+         $(document).ready(function () {
+        loadDashboardData();
+    });
+ 
+    function loadDashboardData() {
+ 
+        // Total Employees
+        $.ajax({
+            url: API_BASE_URL + API_ENDPOINTS.employees,
+            method: "POST",
+            contentType: "application/json",
+            data: JSON.stringify({}),
+            success: function (response) {
+                console.log("EMPLOYEES API RESPONSE:", response);
+                // Support multiple response shapes
+                const employees = Array.isArray(response) ? response : (response.employees || response.data || []);
+                // Filter to show only active employees
+                const activeEmployees = employees.filter(emp => emp.isActive === true);
+                $('#totalEmployees').text(activeEmployees.length);
+            },
+            error: function (jqXHR, textStatus, errorThrown) {
+                console.error("EMPLOYEES ERROR:", textStatus, errorThrown, jqXHR && jqXHR.responseText);
+                $('#totalEmployees').html('<span class="error">Error</span>');
+            }
+        });
+ 
+ 
+        // Active Projects
+        $.ajax({
+            url: API_BASE_URL + API_ENDPOINTS.projects,
+            method: "POST",
+            contentType: "application/json",
+            data: JSON.stringify({}),
+            success: function (response) {
+                const projects = response.data || response;
+                const activeProjects = projects.filter(p => p.projectStatus === "Active");
+                $('#activeProjects').text(activeProjects.length);
+            },
+            error: function () {
+                $('#activeProjects').html('<span class="error">Error</span>');
+            }
+        });
+ 
+        // Bench Employees
+        $.ajax({
+            url: API_BASE_URL + API_ENDPOINTS.reports.bench.list,
+            method: "POST",
+            contentType: "application/json",
+            data: JSON.stringify({}),
+            success: function (response) {
+                console.log("BENCH API:", response);
+                const benchEmployees = Array.isArray(response) ? response : (response.employees || response.data || []);
+                $('#benchEmployees').text(benchEmployees.length);
+            },
+            error: function (jqXHR, textStatus, errorThrown) {
+                console.error("Bench Error:", textStatus, errorThrown, jqXHR && jqXHR.responseText);
+                $('#benchEmployees').html('<span class="error">Error</span>');
+            }
+        });
+ 
+ 
+        // Calculate Utilization
+        setTimeout(() => {
+            const total = parseInt($('#totalEmployees').text()) || 0;
+            const bench = parseInt($('#benchEmployees').text()) || 0;
+            const allocated = total - bench;
+            const rate = total > 0 ? Math.round((allocated / total) * 100) : 0;
+            $('#utilizationRate').text(rate + "%");
+        }, 1000);
+    }
+ 
+    </script>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 Resource Management System. All rights reserved.</p>
+    </footer>
+</body>
+</html>
