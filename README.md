@@ -167,7 +167,7 @@ Employees who are active but not assigned to any project.
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 - **Backend:** ASP.NET Web API, ADO.NET
 - **Database:** SQL Server (Stored Procedures)
